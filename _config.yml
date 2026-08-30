@@ -1,0 +1,6 @@
+theme: jekyll-theme-cayman
+title: WBBSE Class 8 English FlashMaster Pro
+description: Exhaustive MCQ Flashcards & Dual-Voice AI Interactive Quiz Suite for WBBSE Class 8 English Blossoms & Grammar.
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
